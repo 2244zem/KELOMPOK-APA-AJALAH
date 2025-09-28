@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+/* Custom styles for dark mode */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+/* Ensure body takes full height */
+body {
+  min-height: 100vh;
+}
